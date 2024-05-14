@@ -27,8 +27,8 @@ It is likely to happen on macOS with Vim and Python installed using Homebrew. It
 
 Since EditorConfig core executables are usually not supposed to be called by humans from command line, we did not support relative paths for simplicity across all implementations of EditorConfig cores. However, if you really need to call it from the command line (e.g., for debugging), you can use the following way to call it on a POSIX system, if the `realpath` utility is available on your system:
 
-    editorconfig $(realpath my-file.ext)
+    editorconfig "$(realpath my-file.ext)"
 
 or use the following command, if `realpath` is unavailable:
 
-    editorconfig $(pwd)/my-file.ext
+    editorconfig "$(pwd)/my-file.ext"
