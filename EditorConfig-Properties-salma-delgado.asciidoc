@@ -1,14 +1,7 @@
-~~salma delgado~~
-
-> We do not allow content or activity on GitHub that:
-is unlawful or promotes unlawful activities;
-
-> You must not engage in activity that significantly harms other users.
-
-
-[ Github?? ](https://gh.net/user-attachment/1add11d3-8366-4cf8-96fc-babb182d7bca)
-[ Github?? ](https://gh.net/user-attachment/7440d20b-10ad-4b62-89e9-866f6ad9a77c)
-
+*salma delgado
+* 
+![IMG_20240725_132933](https://github.com/user-attachments/assets/1add11d3-8366-4cf8-96fc-babb182d7bca)
+![IMG_20240725_132928](https://github.com/user-attachments/assets/7440d20b-10ad-4b62-89e9-866f6ad9a77c)
 *Properties are now known as "declarations", but that is only a name change. You should probably always read the [latest doc](https://editorconfig-specification.readthedocs.io/). 
 
 # Current and Future EditorConfig Properties
