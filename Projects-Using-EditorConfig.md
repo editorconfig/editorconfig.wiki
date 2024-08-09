@@ -1,3 +1,5 @@
+_The wiki is disabled from public edits due to spams. If you would like to add or change a project here, please open a [new discussion](https://github.com/editorconfig/editorconfig/discussions/new?category=wiki-edits)._
+
 An incomplete list of projects that are using EditorConfig:
 
 [A11Y Project](http://a11yproject.com/) ([source](https://github.com/a11yproject/a11yproject.com/blob/main/.editorconfig)) -- A11Y Project : A community-driven effort to make web accessibility easier.
