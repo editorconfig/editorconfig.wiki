@@ -1,0 +1,1 @@
+The wiki is disabled from public edits due to spams. If you would like to request a change in wiki, please open a [new discussion](https://github.com/editorconfig/editorconfig/discussions/new?category=wiki-edits).
