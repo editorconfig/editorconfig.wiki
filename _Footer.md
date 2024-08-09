@@ -1,1 +1,0 @@
-<p align="right"><code>Editorconfig is awesome</code></p>
