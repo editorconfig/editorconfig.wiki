@@ -9,6 +9,7 @@
 - Johan Sundström [@johan](https://github.com/johan)
 - Florian Neumann [@florianb](https://github.com/florianb)
 - Peter Palaga [@ppalaga](https://github.com/ppalaga)
+- Chris White [@cxw42](https://github.com/cxw42)
 
 ## New Member and Member Kick-out Rules
 
