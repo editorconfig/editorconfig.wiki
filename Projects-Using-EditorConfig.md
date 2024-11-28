@@ -1,4 +1,4 @@
-_The wiki is disabled from public edits due to spams. If you would like to add or change a project here, please open a [new discussion](https://github.com/editorconfig/editorconfig/discussions/new?category=wiki-edits)._
+_The wiki is disabled from public edits due to spams. If you would like to add or change a project here, please open a [new discussion](https://github.com/editorconfig/editorconfig/discussions/new?category=add-a-project-to-the-projects-using-editorconfig-page)._
 
 An incomplete list of projects that are using EditorConfig:
 
