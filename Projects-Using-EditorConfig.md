@@ -198,6 +198,8 @@ jQuery ([source](https://github.com/jquery/jquery)) -- jQuery JavaScript Library
 
 [PoziWorld Elf](https://github.com/PoziWorld/PoziWorld-Elf) ([source](https://github.com/PoziWorld/PoziWorld-Elf/blob/master/.editorconfig)) -- control playback on music websites with your voice.
 
+[PSAppDeployToolkit](https://psappdeploytoolkit.com/) ([source](https://github.com/PSAppDeployToolkit/PSAppDeployToolkit)) -- PSAppDeployToolkit is a versatile solution that streamlines and standardizes the process of software deployment, making it easier than ever to manage your IT environment.
+
 [Python](https://www.python.org/) ([source](https://github.com/python/cpython/)) -- the Python programming language
 
 [qemu](https://www.qemu.org/) ([source](https://git.qemu.org/?p=qemu.git;a=blob;f=.editorconfig;h=b2022e391abfeaf4d7a4eb9b14e682ebf7ba8a43;hb=refs/heads/master)) -- QEMU is a generic and open source machine emulator and virtualizer.
@@ -273,3 +275,4 @@ jQuery ([source](https://github.com/jquery/jquery)) -- jQuery JavaScript Library
 [zsh-completions](http://github.com/zsh-users/zsh-completions#readme) ([source](http://github.com/zsh-users/zsh-completions)) -- Additional completion definitions for [Zsh](http://www.zsh.org/)
 
 Zsh ([source](http://sourceforge.net/p/zsh/code/ci/master/tree/)) -- Zsh is a shell designed for interactive use, although it is also a powerful scripting language.
+
