@@ -118,13 +118,13 @@ _The values are case insensitive. They will be lowercased by the core library._
 
 ### `max_line_length`
 
-Forces hard line wrapping after the amount of characters specified. `off` to
+Forces hard line wrapping after the amount of characters specified. `unset` to
 turn off this feature (use the editor settings).
 
 **Possible Values**
 
 - positive integers
-- `off`
+- `unset`
 
 **Supported By**
 
