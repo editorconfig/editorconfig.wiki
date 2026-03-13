@@ -30,6 +30,8 @@ An incomplete list of projects that are using EditorConfig:
 
 [bower](http://bower.io/) ([source](https://github.com/bower/bower/blob/master/.editorconfig)) -- front-end web package manager
 
+[buildroot](https://buildroot.org/) ([source](https://github.com/buildroot/buildroot/blob/master/.editorconfig)) -- Embedded Linux Environment
+
 [Cachet](https://cachethq.io/) ([source](https://github.com/CachetHQ/Cachet/blob/2.4/.editorconfig)) -- Open Source Status Page
 
 [CakePHP](http://cakephp.org/) ([source](https://github.com/cakephp/cakephp)) -- The Rapid Development Framework for PHP
